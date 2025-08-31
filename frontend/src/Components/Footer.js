@@ -4,7 +4,7 @@ function Footer(){
     return(
         <footer className="bg-primary text-white text-center py-3">
         <Container>
-          <p>© 2024 Intelli Learn. All rights reserved.</p>
+          <p>© 2025 Intelli Learn. All rights reserved.</p>
           <Nav className="justify-content-center">
             <Nav.Link href="#privacy" className="text-white">Privacy Policy</Nav.Link>
             <Nav.Link href="#terms" className="text-white">Terms of Service</Nav.Link>

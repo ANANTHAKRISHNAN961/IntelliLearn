@@ -1,0 +1,50 @@
+import React, { useState } from 'react';
+import { Container, Form, Button, Card } from 'react-bootstrap';
+import { useNavigate } from 'react-router-dom';
+import NavBar from '../Components/NavBar';
+import Footer from '../Components/Footer';
+
+function SignInPage() {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const navigate = useNavigate();
+
+  const handleSignIn = (e) => {
+    e.preventDefault();
+    // TODO: Add logic to authenticate with your backend API
+    console.log('Signing in with:', { email, password });
+    // For now, we'll simulate a successful login and redirect to the dashboard
+    navigate('/dashboard');
+  };
+
+  return (
+    <>
+      <NavBar />
+      <Container className="d-flex justify-content-center align-items-center" style={{ minHeight: '80vh' }}>
+        <Card style={{ width: '400px' }}>
+          <Card.Body>
+            <h2 className="text-center mb-4">Sign In</h2>
+            <Form onSubmit={handleSignIn}>
+              <Form.Group className="mb-3" controlId="formBasicEmail">
+                <Form.Label>Email address</Form.Label>
+                <Form.Control type="email" placeholder="Enter email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+              </Form.Group>
+
+              <Form.Group className="mb-3" controlId="formBasicPassword">
+                <Form.Label>Password</Form.Label>
+                <Form.Control type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+              </Form.Group>
+
+              <Button variant="primary" type="submit" className="w-100">
+                Sign In
+              </Button>
+            </Form>
+          </Card.Body>
+        </Card>
+      </Container>
+      <Footer />
+    </>
+  );
+}
+
+export default SignInPage;
