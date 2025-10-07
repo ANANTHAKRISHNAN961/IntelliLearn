@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import { Container, Row, Col, Form, Button, Card } from 'react-bootstrap';
-import NavBar from '../Components/NavBar';
-import Footer from '../Components/Footer';
 
 function ContactUsPage() {
   const [name, setName] = useState('');
@@ -21,8 +19,7 @@ function ContactUsPage() {
   };
 
   return (
-    <>
-      <NavBar />
+    <div>
       <div className="bg-light py-5">
         <Container>
           <div className="text-center mb-5">
@@ -89,8 +86,7 @@ function ContactUsPage() {
           </Row>
         </Container>
       </div>
-      <Footer />
-    </>
+    </div>
   );
 }
 
