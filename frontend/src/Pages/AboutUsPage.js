@@ -1,7 +1,5 @@
 import React from 'react';
 import { Container, Row, Col, Card, Image } from 'react-bootstrap';
-import NavBar from '../Components/NavBar';
-import Footer from '../Components/Footer';
 
 // Placeholder images - replace with your actual team member photos
 const teamMember1 = '/images/raja.jpg';
@@ -10,8 +8,7 @@ const teamMember3 = '/images/bala.jpg';
 
 function AboutUsPage() {
   return (
-    <>
-      <NavBar />
+    <div>
       {/* Hero Section */}
       <div className="bg-primary text-white text-center py-5">
         <Container>
@@ -136,8 +133,7 @@ function AboutUsPage() {
             </Col>
           </Row>
         </Container>
-      <Footer />
-    </>
+    </div>
   );
 }
 
