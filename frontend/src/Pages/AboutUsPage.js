@@ -4,9 +4,9 @@ import NavBar from '../Components/NavBar';
 import Footer from '../Components/Footer';
 
 // Placeholder images - replace with your actual team member photos
-const teamMember1 = '../images/raja.jpg';
-const teamMember2 = 'https://via.placeholder.com/150';
-const teamMember3 = 'https://via.placeholder.com/150';
+const teamMember1 = '/images/raja.jpg';
+const teamMember2 = '/images/hari.jpg';
+const teamMember3 = '/images/bala.jpg';
 
 function AboutUsPage() {
   return (
@@ -34,30 +34,77 @@ function AboutUsPage() {
       
       {/* Our Team Section */}
       <div className="bg-light py-5">
-        <Container>
-          <h2 className="text-center mb-5">Meet the Team</h2>
-          <Row className="justify-content-center">
-            <Col md={4} className="text-center mb-4">
-              <Image src={teamMember1} roundedCircle className="mb-3" />
-              <h4>Raja</h4>
-              <p className="text-muted">Co-Founder & CEO</p>
-              <p>A lifelong educator passionate about leveraging technology to improve learning outcomes.</p>
-            </Col>
-            <Col md={4} className="text-center mb-4">
-              <Image src={teamMember2} roundedCircle className="mb-3" />
-              <h4>Hari Prasana</h4>
-              <p className="text-muted">Co-Founder & CTO</p>
-              <p>The visionary architect behind our AI engine and platform infrastructure.</p>
-            </Col>
-            <Col md={4} className="text-center mb-4">
-              <Image src={teamMember3} roundedCircle className="mb-3" />
-              <h4>Bala Jothi Adithya</h4>
-              <p className="text-muted">Head of Learning Design</p>
-              <p>An expert in pedagogy who ensures our content is effective and engaging.</p>
-            </Col>
-          </Row>
-        </Container>
-      </div>
+  <Container>
+    <h2 className="text-center mb-5">Meet the Team</h2>
+    <Row className="justify-content-center">
+      <Col md={4} className="text-center mb-4">
+        {/* Wrapper div to create a perfect circle */}
+        <div
+          style={{
+            width: '150px',
+            height: '150px',
+            borderRadius: '50%',
+            overflow: 'hidden',
+            margin: '0 auto 1rem auto',
+            boxShadow: '0 4px 8px rgba(0,0,0,0.1)',
+          }}
+        >
+          <Image
+            src={teamMember1}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <h4>Raja</h4>
+        <p className="text-muted">Co-Founder & CEO</p>
+        <p>A lifelong educator passionate about leveraging technology to improve learning outcomes.</p>
+      </Col>
+
+      <Col md={4} className="text-center mb-4">
+        {/* Wrapper div for the second image */}
+        <div
+          style={{
+            width: '150px',
+            height: '150px',
+            borderRadius: '50%',
+            overflow: 'hidden',
+            margin: '0 auto 1rem auto',
+            boxShadow: '0 4px 8px rgba(0,0,0,0.1)',
+          }}
+        >
+          <Image
+            src={teamMember2}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <h4>Hari Prasana</h4>
+        <p className="text-muted">Co-Founder & CTO</p>
+        <p>The visionary architect behind our AI engine and platform infrastructure.</p>
+      </Col>
+
+      <Col md={4} className="text-center mb-4">
+        {/* Wrapper div for the third image */}
+        <div
+          style={{
+            width: '150px',
+            height: '150px',
+            borderRadius: '50%',
+            overflow: 'hidden',
+            margin: '0 auto 1rem auto',
+            boxShadow: '0 4px 8px rgba(0,0,0,0.1)',
+          }}
+        >
+          <Image
+            src={teamMember3}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <h4>Bala Jothi Adithya</h4>
+        <p className="text-muted">Head of Learning Design</p>
+        <p>An expert in pedagogy who ensures our content is effective and engaging.</p>
+      </Col>
+    </Row>
+  </Container>
+</div>
       
       {/* Our Values Section */}
       <Container className="py-5">

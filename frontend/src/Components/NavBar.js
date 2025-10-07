@@ -9,7 +9,7 @@ function NavBar() {
     <>
       <Navbar bg="primary" variant="dark" expand="lg">
         <Container>
-          <Navbar.Brand href="#home">Intelli Learn</Navbar.Brand>
+          <Navbar.Brand as={Link} to="/">Intelli Learn</Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="me-auto">

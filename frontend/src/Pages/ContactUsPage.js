@@ -63,7 +63,7 @@ function ContactUsPage() {
                     <p>
                       <strong>Address:</strong><br />
                       123 Innovation Drive,<br />
-                      Tech Park, Bangalore, 560100,<br />
+                      Tech Park, Madurai, 625015,<br />
                       India
                     </p>
                     <p><strong>Email:</strong> <a href="mailto:support@intellilearn.com">support@intellilearn.com</a></p>
@@ -72,7 +72,7 @@ function ContactUsPage() {
                     {/* Google Maps Embed */}
                     <div className="map-responsive">
                       <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15555.25363155711!2d77.65483294967384!3d12.91979313271734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13d420658e43%3A0x9d548b72a08342af!2sIntel%20Technology%20India%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1661864114775!5m2!1sen!2sin"
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15722.65631041023!2d78.076603!3d9.878524149999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1756617609405!5m2!1sen!2sin"
                         width="100%"
                         height="200"
                         style={{ border: 0 }}
